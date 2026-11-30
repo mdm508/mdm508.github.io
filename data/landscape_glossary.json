@@ -1,0 +1,14 @@
+[
+  {"id":"world","term":"World","definition":"The complete stored landscape, including parts outside the screen.","example":"A 384 × 64 image stored in world_data."},
+  {"id":"window","term":"Window / viewport","definition":"The portion of the world selected for the output picture.","example":"128 consecutive world columns, wrapping when necessary."},
+  {"id":"coordinate-systems","term":"World and screen coordinates","definition":"Two ways to locate pixels: in the full stored picture or in the smaller output picture.","example":"At offset 300, screen column 0 comes from world column 300."},
+  {"id":"offset","term":"Offset","definition":"The world column chosen for screen column zero.","example":"Increasing offset by one makes a fixed landmark appear one pixel farther left."},
+  {"id":"modulo","term":"Modulo (`%`)","definition":"The remainder operation; with a positive width it maps integer positions into that width's valid range.","example":"(383 + 1) % 384 is 0."},
+  {"id":"renderer","term":"Renderer","definition":"Code that prepares the output image from the world and current state.","example":"draw_window() writes pixels into oled.buffer without showing them."},
+  {"id":"page-alignment","term":"Page alignment","definition":"Keeping the same groups of eight vertical pixels and bit positions between pictures.","example":"Horizontal movement at unchanged y permits whole-byte copying in MONO_VLSB."},
+  {"id":"slice","term":"Slice","definition":"A sequence range whose stop is excluded.","example":"source[8:12] contains indices 8, 9, 10, and 11."},
+  {"id":"bottleneck","term":"Bottleneck","definition":"A stage that limits the speed of the complete process.","example":"Faster rendering cannot eliminate the time spent transferring the frame."},
+  {"id":"benchmark","term":"Benchmark","definition":"A repeatable measurement used to compare implementations under stated conditions.","example":"Time both renderers at the same five offsets, separately from show()."},
+  {"id":"encoding","term":"Encoding and decoding","definition":"Converting information into a representation and reconstructing it from that representation.","example":"Pack PNG pixels into MONO_VLSB bytes, then reconstruct an RGB preview from those bytes."},
+  {"id":"seam","term":"Seam","definition":"The join between the end of a repeating picture and its beginning.","example":"Correct modulo arithmetic can still join a mountain to an unrelated sky edge."}
+]

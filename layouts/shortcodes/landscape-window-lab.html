@@ -1,0 +1,178 @@
+{{ $mode := .Get "mode" | default "pixels" }}
+{{ if not (in (slice "pixels" "bytes") $mode) }}{{ errorf "Unknown landscape model mode %q" $mode }}{{ end }}
+{{ $id := printf "landscape-%s-%d" $mode .Ordinal }}
+<style>
+  .landscape-lab { margin:1.5rem 0; padding:1rem; border:1px solid var(--medium-brown); border-radius:8px; background:var(--light-orange); }
+  .landscape-lab * { box-sizing:border-box; }
+  .landscape-lab [hidden] { display:none !important; }
+  .landscape-lab__pictures { display:grid; grid-template-columns:minmax(0,3fr) minmax(0,1fr); gap:1rem; align-items:start; }
+  .landscape-lab__pictures > div { min-width:0; }
+  .landscape-lab canvas { display:block; width:100%; height:auto; background:#2d2118; image-rendering:pixelated; border-radius:4px; }
+  .landscape-lab__pictures p { margin:0 0 .5rem; font-size:.9rem; line-height:1.5; min-height:3em; }
+  .landscape-lab__controls { display:flex; flex-wrap:wrap; align-items:center; gap:.65rem; margin:1rem 0; }
+  .landscape-lab__controls input[type=range] { flex:1 1 9rem; min-width:0; accent-color:var(--rich-brown); }
+  .landscape-lab :is(button,select) { padding:.45rem .65rem; font:inherit; color:var(--deep-brown); background:var(--cream); border:1px solid var(--medium-brown); border-radius:5px; }
+  .landscape-lab button { cursor:pointer; }
+  .landscape-lab :is(button,select,input):focus-visible { outline:3px solid var(--accent-orange); outline-offset:3px; }
+  .landscape-lab__readout { min-height:4.5em; overflow-wrap:anywhere; }
+  .landscape-lab__ranges { font: .85rem/1.7 ui-monospace,monospace; white-space:pre-wrap; overflow-wrap:anywhere; }
+  .landscape-lab__table { overflow-x:auto; margin:1rem 0; }
+  .landscape-lab table { width:max-content; min-width:100%; margin:0; font: .8rem/1.5 ui-monospace,monospace; }
+  .landscape-lab :is(th,td) { padding:.35rem .45rem; text-align:center; white-space:nowrap; }
+  .landscape-lab td[data-selected=true] { background:#f7cb6b; color:#2d2118; outline:2px solid var(--rich-brown); outline-offset:-2px; }
+  .landscape-lab__formula { margin:.75rem 0; padding:.75rem; background:var(--cream); border-left:3px solid var(--rich-brown); overflow-wrap:anywhere; }
+  .landscape-lab__formula code { white-space:normal; }
+  @media(max-width:480px) { .landscape-lab { padding:.75rem; } .landscape-lab__pictures { gap:.5rem; } }
+</style>
+<section class="landscape-lab" data-landscape-lab data-mode="{{ $mode }}" aria-labelledby="{{ $id }}-title">
+  <h3 id="{{ $id }}-title">{{ if eq $mode "pixels" }}Move the window, keep the world{{ else }}The same window, one page at a time{{ end }}</h3>
+  <div data-interactive hidden>
+    <div class="landscape-lab__pictures">
+      <div><p><strong>World: 24 × 16</strong></p><canvas data-world width="480" height="320" role="img" aria-label="Complete miniature landscape"></canvas></div>
+      <div><p><strong>Screen: 8 × 16</strong></p><canvas data-screen width="160" height="320" role="img" aria-label="Selected window"></canvas></div>
+    </div>
+    <div class="landscape-lab__controls">
+      <label for="{{ $id }}-offset">Offset</label>
+      <input id="{{ $id }}-offset" data-offset type="range" min="0" max="23" step="1" value="0">
+      <output for="{{ $id }}-offset" data-offset-value>0</output>
+      <button type="button" data-previous aria-label="Move window one column left">←</button>
+      <button type="button" data-next aria-label="Move window one column right">→</button>
+      <button type="button" data-boundary>Try offset 22</button>
+      <button type="button" data-reset>Reset</button>
+    </div>
+    <div class="landscape-lab__controls">
+      <label for="{{ $id }}-column">Trace screen column</label>
+      <select id="{{ $id }}-column" data-column>
+        {{ range seq 0 7 }}<option value="{{ . }}">{{ . }}</option>{{ end }}
+      </select>
+      {{ if eq $mode "bytes" }}
+      <label for="{{ $id }}-page">Page</label>
+      <select id="{{ $id }}-page" data-page><option value="0">0 · rows 0–7</option><option value="1">1 · rows 8–15</option></select>
+      {{ end }}
+    </div>
+    <p class="landscape-lab__readout" data-readout role="status" aria-live="polite"></p>
+    {{ if eq $mode "pixels" }}
+    <button type="button" data-rule aria-expanded="false" aria-controls="{{ $id }}-formula">Reveal the coordinate rule</button>
+    <div class="landscape-lab__formula" id="{{ $id }}-formula" data-formula hidden><code>world_x = (offset + screen_x) % 24</code><p>Here 24 is the world width. The remainder brings an out-of-range column back into 0–23. The screen width decides how many columns we copy.</p></div>
+    <p>No auto-play: predict the next frame, then step. The model displays each prepared window immediately; your Pico program must call <code>show()</code>.</p>
+    {{ else }}
+    <div class="landscape-lab__table" tabindex="0" role="region" aria-label="Source page bytes; scroll horizontally for all 24 columns">
+      <table><caption>Source: one 24-byte world page</caption><thead><tr data-source-columns></tr></thead><tbody><tr data-source-bytes></tr></tbody></table>
+    </div>
+    <div class="landscape-lab__table" tabindex="0" role="region" aria-label="Destination page bytes">
+      <table><caption>Destination: one 8-byte screen page</caption><thead><tr data-target-columns></tr></thead><tbody><tr data-target-bytes></tr></tbody></table>
+    </div>
+    <p class="landscape-lab__ranges" data-ranges></p>
+    <p>Gold cells belong to the window. Brackets below use flat array indices with exclusive stops. Changing the page adds a different starting index in each picture.</p>
+    {{ end }}
+  </div>
+  <noscript>On paper, write columns 0–23 on a strip and select eight at offset 22: 22, 23, 0, 1, 2, 3, 4, 5. Each page copies two bytes from its end and six from its beginning. Page 1 starts at source index 24 and destination index 8.</noscript>
+</section>
+<script>
+(() => {
+  const root = document.currentScript.previousElementSibling;
+  if (!root || !root.matches('[data-landscape-lab]')) return;
+  const find = selector => root.querySelector(selector);
+  const width = 24, height = 16, view = 8;
+  const world = new Uint8Array(width * height / 8);
+  const pixel = (x, y) => world[Math.floor(y / 8) * width + x] |= 1 << (y % 8);
+  // One deterministic picture is shared by the pixel and byte models.
+  for (let x = 0; x < width; x++) {
+    pixel(x, 14);
+    const top = 4 + Math.floor(x / 4) % 3 * 2;
+    if (x % 4 < 3) for (let y = top; y < 14; y++) pixel(x, y);
+  }
+  const hex = value => '0x' + value.toString(16).toUpperCase().padStart(2, '0');
+  const wrap = value => ((value % width) + width) % width;
+  const worldCanvas = find('[data-world]'), screenCanvas = find('[data-screen]');
+  const worldContext = worldCanvas.getContext('2d'), screenContext = screenCanvas.getContext('2d');
+  if (!worldContext || !screenContext) return;
+  let offset = 0, column = 0, page = 0;
+
+  function draw(context, canvas, columns, sourceX) {
+    const scale = canvas.width / columns;
+    context.fillStyle = '#2d2118';
+    context.fillRect(0, 0, canvas.width, canvas.height);
+    for (let y = 0; y < height; y++) for (let x = 0; x < columns; x++) {
+      const sx = sourceX(x);
+      if (world[Math.floor(y / 8) * width + sx] & (1 << (y % 8))) {
+        context.fillStyle = '#f7cb6b';
+        context.fillRect(x * scale + 1, y * scale + 1, scale - 2, scale - 2);
+      }
+    }
+  }
+  function outline(context, x, stroke) {
+    context.strokeStyle = stroke;
+    context.lineWidth = 3;
+    const pageOnly = root.dataset.mode === 'bytes';
+    context.strokeRect(x * 20 + 2, pageOnly ? page * 160 + 2 : 2, 16, pageOnly ? 156 : 316);
+  }
+  function cell(row, tag, value, selected) {
+    const item = document.createElement(tag);
+    item.textContent = value;
+    if (tag === 'th') item.setAttribute('scope', 'col');
+    if (selected) item.dataset.selected = 'true';
+    row.appendChild(item);
+  }
+  function render() {
+    const sourceColumns = Array.from({length:view}, (_, x) => wrap(offset + x));
+    const selected = wrap(offset + column);
+    draw(worldContext, worldCanvas, width, x => x);
+    draw(screenContext, screenCanvas, view, x => sourceColumns[x]);
+    sourceColumns.forEach(x => outline(worldContext, x, '#bc8b39'));
+    outline(worldContext, selected, '#fff8e8');
+    outline(screenContext, column, '#fff8e8');
+    find('[data-offset]').value = String(offset);
+    find('[data-offset-value]').textContent = offset;
+    const mapping = `Offset ${offset}. Screen columns 0–7 use world columns ${sourceColumns.join(', ')}. Screen column ${column} comes from world column ${selected}; y stays the same.`;
+    worldCanvas.setAttribute('aria-label', `World 24 by 16. Selected world columns: ${sourceColumns.join(', ')}. Tracing column ${selected}.`);
+    screenCanvas.setAttribute('aria-label', `Window 8 by 16 at offset ${offset}. ${mapping}`);
+    if (root.dataset.mode === 'pixels') {
+      find('[data-readout]').textContent = mapping;
+    } else {
+      const sourceStart = page * width, targetStart = page * view;
+      const first = Math.min(view, width - offset), second = view - first;
+      find('[data-readout]').textContent = `Page ${page}: screen column ${column} (flat index ${targetStart + column}) receives world column ${selected} (flat index ${sourceStart + selected}), value ${hex(world[sourceStart + selected])}. All eight vertical pixel states travel together.`;
+      const rows = ['source-columns','source-bytes','target-columns','target-bytes'].map(name => find(`[data-${name}]`));
+      rows.forEach(row => row.replaceChildren());
+      for (let x = 0; x < width; x++) {
+        cell(rows[0], 'th', x);
+        cell(rows[1], 'td', hex(world[sourceStart + x]), sourceColumns.includes(x));
+      }
+      for (let x = 0; x < view; x++) {
+        cell(rows[2], 'th', x);
+        cell(rows[3], 'td', hex(world[sourceStart + sourceColumns[x]]), x === column);
+      }
+      let ranges = `First ${first} bytes: source[${sourceStart + offset}:${sourceStart + offset + first}] → destination[${targetStart}:${targetStart + first}]`;
+      ranges += second ? `\nThen ${second} bytes: source[${sourceStart}:${sourceStart + second}] → destination[${targetStart + first}:${targetStart + view}]` : '\nNo wrapped second part is needed.';
+      find('[data-ranges]').textContent = ranges;
+    }
+  }
+  find('[data-offset]').addEventListener('input', event => { offset = Number(event.target.value); render(); });
+  find('[data-column]').addEventListener('change', event => { column = Number(event.target.value); render(); });
+  find('[data-previous]').addEventListener('click', () => { offset = wrap(offset - 1); render(); });
+  find('[data-next]').addEventListener('click', () => { offset = wrap(offset + 1); render(); });
+  find('[data-boundary]').addEventListener('click', () => { offset = 22; render(); });
+  find('[data-reset]').addEventListener('click', () => {
+    offset = column = page = 0;
+    find('[data-column]').value = '0';
+    if (find('[data-page]')) find('[data-page]').value = '0';
+    if (find('[data-rule]')) {
+      find('[data-formula]').hidden = true;
+      find('[data-rule]').setAttribute('aria-expanded', 'false');
+      find('[data-rule]').textContent = 'Reveal the coordinate rule';
+    }
+    render();
+  });
+  if (find('[data-page]')) find('[data-page]').addEventListener('change', event => { page = Number(event.target.value); render(); });
+  if (find('[data-rule]')) find('[data-rule]').addEventListener('click', () => {
+    const formula = find('[data-formula]');
+    formula.hidden = !formula.hidden;
+    find('[data-rule]').setAttribute('aria-expanded', String(!formula.hidden));
+    find('[data-rule]').textContent = formula.hidden ? 'Reveal the coordinate rule' : 'Hide the coordinate rule';
+  });
+  find('[data-interactive]').hidden = false;
+  render();
+  root.dataset.ready = 'true';
+})();
+</script>

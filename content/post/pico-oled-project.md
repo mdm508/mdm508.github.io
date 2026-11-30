@@ -22,15 +22,16 @@ If the Pico itself is new to you, read the [Pico WH introduction](/post/raspberr
 
 ## Series Contents
 
-Read the published lessons in order. Each one builds on the ideas introduced before it.
+Read the published phases in order. The optional landscape detour after Phase 5 is a longer project using what you have learned. You can take it then or return to it later.
 
-| Published phase | What you will learn and do | The question behind it |
+| Published lesson | What you will learn and do | The question behind it |
 | --- | --- | --- |
 | [Phase 1: Meet the OLED](/post/meet-the-oled/) | Connect the hardware, locate pixels, place text, and use `show()`. | How can Python control a physical screen? |
 | [Phase 2: Pictures as Data](/post/pictures-as-data/) | Read and construct bytes using binary, hexadecimal, shifts, and masks. | How can numbers represent a picture? |
 | [Phase 3: Memory Organization](/post/pages-and-display-memory/) | Explore a tiny Lite-Brite, flatten a 2D board into a list, and map coordinates to pages, bytes, and bits. | Which stored bit controls a particular pixel? |
 | [Phase 4: The Frame Buffer](/post/the-frame-buffer/) | Connect drawing methods to raw bytes, save frames, and investigate complete-image transfers. | What changes in Pico RAM, and what reaches the screen? |
 | [Phase 5: Drawing Graphics](/post/drawing-graphics/) | Fit shapes and character cells precisely, compose scenes, and animate them with a finite loop. | How does a sequence of still frames create movement? |
+| [Detour: The Endless Landscape](/post/the-endless-landscape/) | Build a scrolling world, test wrapped coordinates, compare renderers, and convert original artwork into bytes. | How can a small screen show a much larger world? |
 | [Phase 6: The SSD1306 Driver](/post/the-ssd1306-driver/) | Read the real driver, follow its class relationships, and record its transfer requests. | Where do methods come from, and how can we test what they do? |
 
 ### Coming Next

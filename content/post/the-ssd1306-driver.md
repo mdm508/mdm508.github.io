@@ -9,7 +9,7 @@ reading_time: 90
 toc_depth: 3
 ---
 
-<aside class="lesson-context" aria-label="Related guides">Part of the <a href="/post/pico-oled-project/">Pico OLED project: guide and lesson roadmap</a>. Previously: <a href="/post/drawing-graphics/">Phase 5: Drawing Graphics</a>.</aside>
+<aside class="lesson-context" aria-label="Related guides">Part of the <a href="/post/pico-oled-project/">Pico OLED project: guide and lesson roadmap</a>. Previously: <a href="/post/drawing-graphics/">Phase 5: Drawing Graphics</a>. Optional project before this lesson: <a href="/post/the-endless-landscape/">The Endless Landscape</a>.</aside>
 
 Open `ssd1306.py` and search for `def text`. Nothing! Yet `oled.text("Hi Yush", 0, 0)` has worked all along. **Where did that method come from?** Today we'll follow the calls behind familiar commands. By the end, you'll be able to follow those calls on one display object and explain when it uses a separate connection object. We'll use a recorder to check our reasoning.
 
@@ -505,6 +505,6 @@ You can now trace a drawing call into memory, a `show()` call into a transfer, a
 
 Phase 7 is planned. Until then, use your recorder to compare `contrast()`, `poweroff()`, and `poweron()`: predict the number of command and image transfers, then inspect the code and log.
 
-[Back to Phase 5 ←](/post/drawing-graphics/) · [Project roadmap](/post/pico-oled-project/)
+[Back to the landscape detour ←](/post/the-endless-landscape/) · [Back to Phase 5](/post/drawing-graphics/) · [Project roadmap](/post/pico-oled-project/)
 
 Source notes: excerpts and experiments use the [driver supplied in our kit](/downloads/pico/phase-1-kit/ssd1306.py), distributed with its [MIT license](/downloads/pico/phase-1-kit/LICENSE.txt). For more detail, see [MicroPython's FrameBuffer reference](https://docs.micropython.org/en/v1.26.0/library/framebuf.html), the [upstream SSD1306 driver](https://github.com/micropython/micropython-lib/blob/master/micropython/drivers/display/ssd1306/ssd1306.py), and Python's explanations of [classes and inheritance](https://docs.python.org/3/tutorial/classes.html#inheritance) and [`super()`](https://docs.python.org/3/library/functions.html#super).

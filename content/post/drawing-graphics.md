@@ -349,10 +349,10 @@ Appending a transfer to the broken loop would reveal the last frame, but would s
 
 ## What's next {#next-the-ssd1306-driver}
 
-You can now explain a scene's positions, prepare it from a changing value, and send it at the right point in a loop. We have used the driver extensively; next we'll open it. **How does it share work with `framebuf.FrameBuffer`, and which parts are specific to this OLED?**
+You can now explain a scene's positions, prepare it from a changing value, and send it at the right point in a loop. Want to put those tools together in a larger project? Take [The Endless Landscape detour](/post/the-endless-landscape/): build a world wider than the OLED, move a window through it, and use its page layout to make rendering faster.
 
-In [Phase 6: The SSD1306 Driver](/post/the-ssd1306-driver/), we will trace those calls through the real source and use a recorder to test what the driver sends.
+The detour comes before [Phase 6: The SSD1306 Driver](/post/the-ssd1306-driver/), where we will open the borrowed driver, trace its method calls, and use a recorder to test what it sends. You can also go straight to Phase 6 and return to the project later.
 
-[Continue to Phase 6: The SSD1306 Driver →](/post/the-ssd1306-driver/) · [Back to Phase 4 ←](/post/the-frame-buffer/) · [Project roadmap](/post/pico-oled-project/)
+[Take the detour: The Endless Landscape →](/post/the-endless-landscape/) · [Continue to Phase 6](/post/the-ssd1306-driver/) · [Back to Phase 4 ←](/post/the-frame-buffer/) · [Project roadmap](/post/pico-oled-project/)
 
 For reference: [MicroPython drawing and 8 × 8 text](https://docs.micropython.org/en/v1.26.0/library/framebuf.html), the [implementation that provides `fill_rect()`](https://github.com/micropython/micropython/blob/v1.26.0/extmod/modframebuf.c), and [`sleep_ms()` timing](https://docs.micropython.org/en/v1.26.0/library/time.html#time.sleep_ms).
