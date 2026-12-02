@@ -51,6 +51,11 @@
       width: var(--toolbar-span);
       z-index: 2;
       grid-area: toolbar;
+      overflow: auto;
+    }
+    .toolbar > button,
+    .toolbar > .toolbar-sep {
+      flex-shrink: 0;
     }
 
     body.toolbar-right main {
@@ -75,6 +80,8 @@
       justify-content: center;
       width: 100%;
       height: var(--toolbar-span);
+      overflow-x: auto;
+      overflow-y: hidden;
       border-right: none;
       border-bottom: 1px solid var(--border);
       box-shadow: 0 6px 24px var(--shadow);
@@ -228,6 +235,108 @@
 
     .settings-panel .row {
       margin-bottom: 10px;
+    }
+
+    .random-range {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .random-range label {
+      display: grid;
+      gap: 6px;
+      margin: 8px 0;
+    }
+    .random-range input {
+      width: 100%;
+      min-width: 0;
+      border-radius: 10px;
+      padding: 10px 12px;
+      border: 2px solid #16462e;
+      background: #0f2418;
+      color: #f8fafc;
+      font: inherit;
+      font-size: 1rem;
+    }
+    .random-help {
+      margin: 4px 0 12px;
+      color: #cbd5e1;
+      line-height: 1.35;
+    }
+    .random-roll-button {
+      width: 100%;
+      height: auto;
+      padding: 11px 14px;
+      border: 2px solid #65a30d;
+      border-radius: 10px;
+      background: #365314;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+    .random-result {
+      display: grid;
+      justify-items: center;
+      min-height: 118px;
+      margin-top: 14px;
+      padding: 10px;
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 12px;
+      background: rgba(255,255,255,0.04);
+      text-align: center;
+    }
+    .random-d20 {
+      width: 112px;
+      height: 112px;
+      overflow: visible;
+      filter: drop-shadow(0 8px 9px rgba(0,0,0,0.4));
+    }
+    .random-d20.is-rolling {
+      animation: d20-roll 850ms cubic-bezier(.2,.8,.25,1) both;
+      transform-origin: center;
+      transform-box: fill-box;
+    }
+    .random-d20-number {
+      fill: #fff7d6;
+      font: 700 28px "Baloo 2", system-ui, sans-serif;
+      text-anchor: middle;
+      dominant-baseline: central;
+      paint-order: stroke;
+      stroke: #243b21;
+      stroke-width: 2px;
+      stroke-linejoin: round;
+    }
+    .random-number-result {
+      padding: 18px 12px;
+      color: #fef3c7;
+      font-size: clamp(2rem, 12vw, 3.5rem);
+      font-weight: 700;
+      line-height: 1;
+      overflow-wrap: anywhere;
+    }
+    .random-result-caption {
+      margin: 6px 0 0;
+      color: #d1d5db;
+      font-size: 0.95rem;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    @keyframes d20-roll {
+      0% { transform: translateY(-10px) rotateX(0deg) rotateY(0deg) rotateZ(-16deg) scale(.82); }
+      38% { transform: translateY(-18px) rotateX(390deg) rotateY(250deg) rotateZ(165deg) scale(1.12); }
+      72% { transform: translateY(2px) rotateX(690deg) rotateY(470deg) rotateZ(300deg) scale(.98); }
+      100% { transform: translateY(0) rotateX(720deg) rotateY(540deg) rotateZ(344deg) scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .random-d20.is-rolling { animation: none; }
     }
 
     .settings-grid {
@@ -614,6 +723,7 @@
       <button id="bomb" title="Bomb (Space)">💣</button>
       <div class="toolbar-sep"></div>
       <button id="timer-btn" title="Add timer (Alt+1-9/0, 6)">⏱️</button>
+      <button id="random-btn" title="Random number generator" aria-label="Random number generator">🎲</button>
       <button id="radio-btn" title="KUSC Radio">📻</button>
       <button id="toolbar-settings" title="Toolbar settings">⚙️</button>
     </nav>
@@ -722,6 +832,7 @@
       bomb: document.getElementById('bomb'),
       toolbar: document.getElementById('toolbar-settings'),
       timer: document.getElementById('timer-btn'),
+      random: document.getElementById('random-btn'),
     };
 
     // History (undo/redo) using image snapshots
@@ -1450,6 +1561,113 @@
       };
     };
 
+    let randomRange = { minimum: 1, maximum: 20 };
+    let randomResultTimer = null;
+    const renderRandomSettings = () => {
+      settingsPanel.innerHTML = `
+        <h3>Random number</h3>
+        <p class="random-help">Choose inclusive whole-number limits. A 1–20 range rolls an animated twenty-sided die; other ranges show the number.</p>
+        <form id="random-form">
+          <div class="random-range">
+            <label for="random-minimum">Minimum
+              <input id="random-minimum" name="minimum" type="number" step="1" value="${randomRange.minimum}" required inputmode="numeric">
+            </label>
+            <label for="random-maximum">Maximum
+              <input id="random-maximum" name="maximum" type="number" step="1" value="${randomRange.maximum}" required inputmode="numeric">
+            </label>
+          </div>
+          <button class="random-roll-button" type="submit">Roll</button>
+        </form>
+        <div class="random-result" id="random-result" aria-label="Random result"></div>
+        <p class="sr-only" id="random-status" role="status" aria-live="polite" aria-atomic="true"></p>
+      `;
+
+      const form = document.getElementById('random-form');
+      const minimumInput = document.getElementById('random-minimum');
+      const maximumInput = document.getElementById('random-maximum');
+      const resultPanel = document.getElementById('random-result');
+      const status = document.getElementById('random-status');
+      minimumInput.addEventListener('input', () => {
+        minimumInput.setCustomValidity('');
+        maximumInput.setCustomValidity('');
+      });
+      maximumInput.addEventListener('input', () => {
+        minimumInput.setCustomValidity('');
+        maximumInput.setCustomValidity('');
+      });
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const minimum = Number(minimumInput.value);
+        const maximum = Number(maximumInput.value);
+        if (!Number.isSafeInteger(minimum)) {
+          minimumInput.setCustomValidity('Enter a whole number within the safe integer range.');
+          minimumInput.reportValidity();
+          resultPanel.textContent = 'Please enter valid whole-number limits.';
+          status.textContent = 'Enter a whole number for the minimum.';
+          return;
+        }
+        if (!Number.isSafeInteger(maximum)) {
+          maximumInput.setCustomValidity('Enter a whole number within the safe integer range.');
+          maximumInput.reportValidity();
+          resultPanel.textContent = 'Please enter valid whole-number limits.';
+          status.textContent = 'Enter a whole number for the maximum.';
+          return;
+        }
+        if (minimum > maximum) {
+          maximumInput.setCustomValidity('Maximum must be greater than or equal to minimum.');
+          maximumInput.reportValidity();
+          resultPanel.textContent = 'The maximum must be greater than or equal to the minimum.';
+          status.textContent = 'The maximum must be greater than or equal to the minimum.';
+          return;
+        }
+        const span = maximum - minimum + 1;
+        if (!Number.isSafeInteger(span)) {
+          maximumInput.setCustomValidity('The selected range is too wide. Choose a smaller range.');
+          maximumInput.reportValidity();
+          resultPanel.textContent = 'That range is too wide. Choose a smaller range.';
+          status.textContent = 'That range is too wide. Choose a smaller range.';
+          return;
+        }
+
+        maximumInput.setCustomValidity('');
+        randomRange = { minimum, maximum };
+        const result = minimum + Math.floor(Math.random() * span);
+        if (randomResultTimer !== null) window.clearTimeout(randomResultTimer);
+
+        if (minimum === 1 && maximum === 20) {
+          resultPanel.innerHTML = `
+            <svg class="random-d20 is-rolling" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+              <path d="M60 4 94 14 116 42 108 78 84 106 48 116 16 95 4 60 20 28 42 8Z" fill="#9a6a24" stroke="#f5d78e" stroke-width="3" stroke-linejoin="round"/>
+              <g stroke="#f8dfa0" stroke-width="1.2" stroke-linejoin="round">
+                <path d="M60 60 60 4 77 9Z" fill="#d29a3a"/><path d="M60 60 77 9 94 14Z" fill="#b77b29"/>
+                <path d="M60 60 94 14 105 28Z" fill="#e0b458"/><path d="M60 60 105 28 116 42Z" fill="#a97327"/>
+                <path d="M60 60 116 42 112 60Z" fill="#cf9637"/><path d="M60 60 112 60 108 78Z" fill="#ad7426"/>
+                <path d="M60 60 108 78 96 92Z" fill="#d5a044"/><path d="M60 60 96 92 84 106Z" fill="#aa7126"/>
+                <path d="M60 60 84 106 66 111Z" fill="#d5a044"/><path d="M60 60 66 111 48 116Z" fill="#b87c29"/>
+                <path d="M60 60 48 116 32 100.5Z" fill="#d29a3a"/><path d="M60 60 32 100.5 16 95Z" fill="#b77b29"/>
+                <path d="M60 60 16 95 10 77.5Z" fill="#e0b458"/><path d="M60 60 10 77.5 4 60Z" fill="#a97327"/>
+                <path d="M60 60 4 60 12 44Z" fill="#cf9637"/><path d="M60 60 12 44 20 28Z" fill="#ad7426"/>
+                <path d="M60 60 20 28 31 18Z" fill="#d5a044"/><path d="M60 60 31 18 42 8Z" fill="#aa7126"/>
+                <path d="M60 60 42 8 51 6Z" fill="#d5a044"/><path d="M60 60 51 6 60 4Z" fill="#b87c29"/>
+              </g>
+              <circle cx="60" cy="60" r="23" fill="#68451d" fill-opacity=".86" stroke="#f5d78e" stroke-width="2"/>
+              <text class="random-d20-number" x="60" y="61">${result}</text>
+            </svg>
+            <p class="random-result-caption">d20 result</p>
+          `;
+          status.textContent = 'Rolling a twenty-sided die.';
+          randomResultTimer = window.setTimeout(() => {
+            status.textContent = `The die shows ${result}.`;
+            randomResultTimer = null;
+          }, 850);
+        } else {
+          resultPanel.innerHTML = `<output class="random-number-result" aria-label="Random number">${result}</output>`;
+          status.textContent = `Random number: ${result}.`;
+        }
+      });
+    };
+
     const renderRadioSettings = () => {
       settingsPanel.innerHTML = `
         <h3>KUSC Radio</h3>
@@ -1589,6 +1807,12 @@
     buttons.bomb.onclick = () => { flashButton(buttons.bomb); bomb(); };
     buttons.toolbar.onclick = () => { flashButton(buttons.toolbar); toggleToolbarSettings(); };
     buttons.timer.onclick = () => { flashButton(buttons.timer); settingsMode = 'timer'; renderTimerSettings(); showSettings(); };
+    buttons.random.onclick = () => {
+      flashButton(buttons.random);
+      settingsMode = 'random';
+      renderRandomSettings();
+      showSettings();
+    };
     buttons.image.onclick = () => {
       if (!imageActive) {
         imageActive = true;
