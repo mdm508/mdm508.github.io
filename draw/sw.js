@@ -1,7 +1,7 @@
 // Service worker.
 // See https://developer.chrome.com/docs/workbox/caching-strategies-overview/ for service-worker-related documentation.
 
-const cacheName = 'v1';
+const cacheName = 'v2';
 
 self.addEventListener('fetch', (event) => {
 	// We need to pass a Promise to event.respondWith — event.respondWith
