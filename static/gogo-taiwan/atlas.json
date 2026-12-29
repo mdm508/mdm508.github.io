@@ -1,0 +1,1361 @@
+{
+  "version": 1,
+  "checked": "2026-12-28",
+  "regions": {
+    "09007": {
+      "code": "09007",
+      "name": "連江縣",
+      "nameEn": "Matsu / Lienchiang",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "10002": {
+      "code": "10002",
+      "name": "宜蘭縣",
+      "nameEn": "Yilan",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "10007": {
+      "code": "10007",
+      "name": "彰化縣",
+      "nameEn": "Changhua",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "10008": {
+      "code": "10008",
+      "name": "南投縣",
+      "nameEn": "Nantou",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "10009": {
+      "code": "10009",
+      "name": "雲林縣",
+      "nameEn": "Yunlin",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "10013": {
+      "code": "10013",
+      "name": "屏東縣",
+      "nameEn": "Pingtung",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "10017": {
+      "code": "10017",
+      "name": "基隆市",
+      "nameEn": "Keelung",
+      "intro": "Keelung is a port city northeast of Taipei. This lesson moves between eastern fishing villages, the western coast and the inner harbour."
+    },
+    "63000": {
+      "code": "63000",
+      "name": "臺北市",
+      "nameEn": "Taipei",
+      "intro": "The old city meets the river. Start in Dadaocheng, then notice when the episode crosses into New Taipei."
+    },
+    "65000": {
+      "code": "65000",
+      "name": "新北市",
+      "nameEn": "New Taipei",
+      "intro": "New Taipei surrounds Taipei City and reaches the sea. These lessons visit both banks of the Tamsui River and Jinshan on the north coast."
+    },
+    "67000": {
+      "code": "67000",
+      "name": "臺南市",
+      "nameEn": "Tainan",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "68000": {
+      "code": "68000",
+      "name": "桃園市",
+      "nameEn": "Taoyuan",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "10020": {
+      "code": "10020",
+      "name": "嘉義市",
+      "nameEn": "Chiayi City",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "10010": {
+      "code": "10010",
+      "name": "嘉義縣",
+      "nameEn": "Chiayi County",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "09020": {
+      "code": "09020",
+      "name": "金門縣",
+      "nameEn": "Kinmen",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "64000": {
+      "code": "64000",
+      "name": "高雄市",
+      "nameEn": "Kaohsiung",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "10014": {
+      "code": "10014",
+      "name": "臺東縣",
+      "nameEn": "Taitung",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "10015": {
+      "code": "10015",
+      "name": "花蓮縣",
+      "nameEn": "Hualien",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "10016": {
+      "code": "10016",
+      "name": "澎湖縣",
+      "nameEn": "Penghu",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "10018": {
+      "code": "10018",
+      "name": "新竹市",
+      "nameEn": "Hsinchu City",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "66000": {
+      "code": "66000",
+      "name": "臺中市",
+      "nameEn": "Taichung",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "10005": {
+      "code": "10005",
+      "name": "苗栗縣",
+      "nameEn": "Miaoli",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    },
+    "10004": {
+      "code": "10004",
+      "name": "新竹縣",
+      "nameEn": "Hsinchu County",
+      "intro": "This county or city is not covered by the first three lessons yet."
+    }
+  },
+  "lessons": [
+    {
+      "id": "1",
+      "title": "台北 沿著藍色公路去旅行",
+      "titleEn": "Along the Blue Highway: Taipei, Tamsui and Bali",
+      "shortTitle": "The river connects us",
+      "episode": "126",
+      "videoId": "LpWhxGrLl3M",
+      "youtubeUrl": "https://www.youtube.com/watch?v=LpWhxGrLl3M",
+      "lingqUrl": "https://www.lingq.com/en/learn/zh-t/web/lesson/47493597",
+      "published": "2014-11-10",
+      "summary": "Begin in Dadaocheng with a temple visit, market sweets and a café in an old shophouse. Follow the Tamsui River toward Tamsui and Bali for a historic chocolate exhibition, horse riding, water sports, mangrove ecology, ferry-side snacks and a pomelo farm meal.",
+      "summaryZh": "",
+      "geography": "This is not a Taipei-City-only trip: Dadaocheng is in Taipei City, while Tamsui and Bali are districts of New Taipei City. Tamsui and Bali face one another across the river mouth.",
+      "regions": [
+        "63000",
+        "65000"
+      ],
+      "image": "images/lesson-1.jpg",
+      "color": "#067d82",
+      "places": [
+        {
+          "id": "xiahai-temple",
+          "order": 1,
+          "name": "台北霞海城隍廟",
+          "nameEn": "Xiahai City God Temple",
+          "lat": 25.0556263,
+          "lng": 121.5102099,
+          "region": "63000",
+          "address": "臺北市大同區迪化街一段61號",
+          "district": "大同區／大稻埕",
+          "description": "The host returns to the temple to give thanks after an earlier wish. The segment introduces the City God, Yue Lao and the small temple's place in Dadaocheng's local religious life.",
+          "descriptionZh": "",
+          "seconds": 125,
+          "located": true,
+          "approximate": false,
+          "precision": "building-footprint center from OpenStreetMap; not an entrance survey",
+          "visitNotes": [
+            "Listed by Taipei's official tourism and national religious-heritage sources; check the temple's own announcements before visiting."
+          ],
+          "sources": [
+            {
+              "url": "https://taiwangods.moi.gov.tw/Religious_Culture/html/Landscape/1_0011.aspx?i=13",
+              "title": "taiwangods.moi.gov.tw"
+            },
+            {
+              "url": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=212",
+              "title": "taiwangods.moi.gov.tw"
+            },
+            {
+              "url": "https://www.travel.taipei/en/attraction/details/488/",
+              "title": "travel.taipei"
+            },
+            {
+              "url": "https://www.openstreetmap.org/way/201280869",
+              "title": "openstreetmap.org"
+            },
+            {
+              "url": "https://nominatim.openstreetmap.org/search?q=%E5%8F%B0%E5%8C%97%E9%9C%9E%E6%B5%B7%E5%9F%8E%E9%9A%8D%E5%BB%9F&format=jsonv2&limit=1",
+              "title": "nominatim.openstreetmap.org"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "yongle-market",
+          "order": 2,
+          "name": "永樂市場・杏仁露",
+          "nameEn": "Yongle Market and almond dessert",
+          "lat": 25.0548691,
+          "lng": 121.5105511,
+          "region": "63000",
+          "address": "臺北市大同區迪化街一段21號",
+          "district": "大同區／大稻埕",
+          "description": "A short walk from the temple brings the host to a handmade almond dessert served with red beans. The pin represents Yongle Market, not an independently verified stall counter.",
+          "descriptionZh": "",
+          "seconds": 357,
+          "located": true,
+          "approximate": true,
+          "precision": "market-building anchor; the individual almond-dessert vendor was not verified",
+          "visitNotes": [
+            "The market remains listed by Taipei City's Markets Administration Office. Individual stalls and opening arrangements can differ from this 2014 episode."
+          ],
+          "sources": [
+            {
+              "url": "https://www.tcma.gov.taipei/News_Content.aspx?n=1A4C7120ABFD0F9F&s=C58B40D5621B5A00&sms=26C5BF03E7963F4E",
+              "title": "tcma.gov.taipei"
+            },
+            {
+              "url": "https://www.travel.taipei/zh-tw/pictorial/article/48035",
+              "title": "travel.taipei"
+            },
+            {
+              "url": "https://www.openstreetmap.org/way/201268687",
+              "title": "openstreetmap.org"
+            },
+            {
+              "url": "https://nominatim.openstreetmap.org/search?q=%E6%B0%B8%E6%A8%82%E5%B8%82%E5%A0%B4%20%E5%8F%B0%E5%8C%97&format=jsonv2&limit=1",
+              "title": "nominatim.openstreetmap.org"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "fleisch-dihua",
+          "order": 3,
+          "name": "福來許珈琲館・私廚",
+          "nameEn": "Fleisch Café and private dining",
+          "lat": 25.0556889,
+          "lng": 121.5099081,
+          "region": "63000",
+          "address": "臺北市大同區迪化街一段76號（節目包含樓上私廚）",
+          "district": "大同區／大稻埕",
+          "description": "An old shophouse combines a café, design goods and upper-floor private dining. The episode explores vintage service culture, tea drinks and a multi-course meal.",
+          "descriptionZh": "",
+          "seconds": 474,
+          "located": true,
+          "approximate": false,
+          "precision": "OpenStreetMap business point at the original 76 Dihua Street premises",
+          "visitNotes": [
+            "The business's contact page lists 76 Dihua Street. The episode's upstairs private-dining service and menu are historical and require reconfirmation. Do not substitute the later tea-house branch at number 94."
+          ],
+          "sources": [
+            {
+              "url": "https://fleischcafe.weebly.com/contact.html",
+              "title": "fleischcafe.weebly.com"
+            },
+            {
+              "url": "https://www.travel.taipei/zh-tw/pictorial/article/18029",
+              "title": "travel.taipei"
+            },
+            {
+              "url": "https://www.travel.taipei/file/2425/",
+              "title": "travel.taipei"
+            },
+            {
+              "url": "https://www.openstreetmap.org/node/3835295061",
+              "title": "openstreetmap.org"
+            },
+            {
+              "url": "https://api.openstreetmap.org/api/0.6/node/3835295061.json",
+              "title": "api.openstreetmap.org"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "dadaocheng-wharf",
+          "order": 4,
+          "name": "大稻埕碼頭・藍色公路",
+          "nameEn": "Dadaocheng Wharf and the river cruise",
+          "lat": 25.056511,
+          "lng": 121.507419,
+          "region": "63000",
+          "address": "臺北市大同區大稻埕碼頭，環河北路與民生西路口、5號水門內",
+          "district": "大同區／大稻埕河岸",
+          "description": "The journey leaves Dadaocheng by boat and follows the Tamsui River toward its mouth. The cruise uses Guandu Bridge and the changing riverbanks to explain how Taipei and New Taipei connect by water.",
+          "descriptionZh": "",
+          "seconds": 916,
+          "located": true,
+          "approximate": true,
+          "precision": "wharf-area point from Taipei City's public blue-highway facility coordinate list; not a verified boarding gate",
+          "visitNotes": [
+            "The wharf is listed by Taipei tourism. This episode does not establish a current timetable or guarantee that the same sailing operates; check the operator before planning a trip."
+          ],
+          "sources": [
+            {
+              "url": "https://www.travel.taipei/zh-tw/attraction/details/1",
+              "title": "travel.taipei"
+            },
+            {
+              "url": "https://www.tad.gov.tw/m1.aspx?id=A12-00004&sno=0001016",
+              "title": "tad.gov.tw"
+            },
+            {
+              "url": "https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=5pS%2F5bqc6LOH6KiK5YWs6ZaLX%2BWFrOWFsemBi%2Bi8uOWNgOWfn%2Bebo%2Bimluezu%2Be1sSjomZXntrLlhazlkYopLTExMTA4MDIucGRm&u=LzAwMS9VcGxvYWQvNDU4L3JlbGZpbGUvMC85MzQ2OS9kY2Y0NjhhMy0zYjcyLTQyMjgtOTQyOC04ZDQzMjgwZDViOTYucGRm",
+              "title": "www-ws.gov.taipei"
+            }
+          ],
+          "photo": {
+            "path": "images/dadaocheng-wharf.jpg",
+            "alt": "Dadaocheng Pier on Taipei's Tamsui River",
+            "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%A8%BB%E5%9F%95%E7%A2%BC%E9%A0%AD_Dadaocheng_Pier_-_panoramio.jpg",
+            "creator": "lienyuan lee",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+          },
+          "subStops": []
+        },
+        {
+          "id": "chocolate-wonderland-historical",
+          "order": 5,
+          "name": "世界巧克力夢公園（歷史展場）",
+          "nameEn": "World Chocolate Wonderland — historical venue",
+          "lat": null,
+          "lng": null,
+          "region": "65000",
+          "address": "歷史店址：新北市淡水區觀海路91號，漁人碼頭一帶；非現行開放店址",
+          "district": "淡水區／漁人碼頭",
+          "description": "The 2014 episode visits a chocolate-themed exhibition near Fisherman's Wharf, with sculptures, chocolate craft demonstrations and a DIY workshop. Retain this as part of the episode's history, not as a current attraction recommendation.",
+          "descriptionZh": "",
+          "seconds": 1090,
+          "located": false,
+          "approximate": false,
+          "precision": "unlocated historical entrance; intentionally no precise pin",
+          "visitNotes": [
+            "Reported closed by current travel listings. No independently verified closure date or active replacement was found. Do not present old opening hours, tickets or the former address as a current business."
+          ],
+          "sources": [
+            {
+              "url": "https://www.abic.com.tw/place/view/id/2319",
+              "title": "abic.com.tw"
+            },
+            {
+              "url": "https://bluezz.com.tw/c.php?id=36290",
+              "title": "bluezz.com.tw"
+            },
+            {
+              "url": "https://travel.taipei/zh-tw/attraction/details/120",
+              "title": "travel.taipei"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "shalun-horse-riding",
+          "order": 6,
+          "name": "綠野馬場・沙崙騎馬",
+          "nameEn": "Greenfield equestrian venue and Shalun horse riding",
+          "lat": 25.188804238221373,
+          "lng": 121.41654281538082,
+          "region": "65000",
+          "address": "新北市淡水區淡海路298號（綠野馬術文創園區）",
+          "district": "淡水區／沙崙",
+          "description": "Coach Xiaomei introduces the host to a horse before a sunset riding experience beside Shalun beach. The pin orients the equestrian venue area; it does not mark the horse's route along the beach.",
+          "descriptionZh": "",
+          "seconds": 1478,
+          "located": true,
+          "approximate": true,
+          "precision": "approximate venue area from the official 2021 National Games embedded venue map; not a current access gate or riding route",
+          "visitNotes": [
+            "The operator name is in the publisher's episode tags, and the venue/address is documented by the 2021 National Games. Current operator services, access and riding availability have not been independently confirmed."
+          ],
+          "sources": [
+            {
+              "url": "https://sport110ntpc.com/venueid-27",
+              "title": "sport110ntpc.com"
+            },
+            {
+              "url": "https://www.openstreetmap.org/way/371324934",
+              "title": "openstreetmap.org"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "tamsui-wakeboarding-unlocated",
+          "order": 7,
+          "name": "淡水河寬板滑水（登船點未確認）",
+          "nameEn": "Tamsui River wakeboarding — launch point unverified",
+          "lat": null,
+          "lng": null,
+          "region": "65000",
+          "address": "淡水河河面活動；節目未確認可供導航的登船地址",
+          "district": "淡水河流域（概略）",
+          "description": "Coach Hunter explains boat-towed wakeboarding and helps the host try it. The transcript does not identify a reliable launch address or a currently operating booking provider, so no precise pin is supplied.",
+          "descriptionZh": "",
+          "seconds": 1715,
+          "located": false,
+          "approximate": false,
+          "precision": "unknown; no map pin",
+          "visitNotes": [
+            "Historical activity segment, not a current bookable offer. Verify an operator and its actual launch site independently before planning any water activity."
+          ],
+          "sources": [
+            {
+              "url": "https://www.youtube.com/watch?v=LpWhxGrLl3M&t=1714s",
+              "title": "youtube.com"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "hongshulin-ecology",
+          "order": 8,
+          "name": "紅樹林生態教育館・河岸步道",
+          "nameEn": "Hongshulin Mangrove Ecology Education Center",
+          "lat": 25.1546975,
+          "lng": 121.4586965,
+          "region": "65000",
+          "address": "新北市淡水區中正東路二段68號2樓（捷運紅樹林站）",
+          "district": "淡水區／紅樹林",
+          "description": "Near Hongshulin MRT station, a forestry guide introduces mangroves and the estuary ecosystem from the education center and adjacent riverside route. This gives the journey a clear nature-and-geography stop after the water activities.",
+          "descriptionZh": "",
+          "seconds": 2098,
+          "located": true,
+          "approximate": false,
+          "precision": "official forestry center Google-map point",
+          "visitNotes": [
+            "Consult the Forestry and Nature Conservation Agency's current center notice before visiting. The protected mangrove reserve is not unrestricted tourist-access land; use public paths or authorized guided access."
+          ],
+          "sources": [
+            {
+              "url": "https://recreation.forest.gov.tw/Education/EE?typ=12&typ_id=HSL",
+              "title": "recreation.forest.gov.tw"
+            },
+            {
+              "url": "https://newtaipei.travel/file/1132",
+              "title": "newtaipei.travel"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "bali-old-street",
+          "order": 9,
+          "name": "八里渡船頭老街・雙胞胎小吃",
+          "nameEn": "Bali Ferry Old Street and fried twin buns",
+          "lat": 25.15844,
+          "lng": 121.4347,
+          "region": "65000",
+          "address": "新北市八里區渡船頭街",
+          "district": "八里區／渡船頭",
+          "description": "After crossing to the river's left bank, the host explores the ferry-side snack street and tries freshly fried twin buns and a milk-flavored roll. The pin marks the old-street area, not a separately verified shop entrance.",
+          "descriptionZh": "",
+          "seconds": 2332,
+          "located": true,
+          "approximate": true,
+          "precision": "official New Taipei old-street anchor; vendor counter unverified",
+          "visitNotes": [
+            "The old street and ferry connection are listed by New Taipei tourism. The episode's specific vendor, crossing duration and operating arrangements should not be assumed unchanged."
+          ],
+          "sources": [
+            {
+              "url": "https://newtaipei.travel/zh-tw/attractions/detail/110659",
+              "title": "newtaipei.travel"
+            },
+            {
+              "url": "https://www.travel.taipei/zh-tw/attraction/details/279",
+              "title": "travel.taipei"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "doris-forest",
+          "order": 10,
+          "name": "桃樂絲森林・八里文旦柚",
+          "nameEn": "Doris Forest and Bali pomelo farming",
+          "lat": 25.12461,
+          "lng": 121.40716,
+          "region": "65000",
+          "address": "新北市八里區荖阡里荖阡坑路6鄰34之5號",
+          "district": "八里區／觀音山山麓",
+          "description": "The final segment visits a pomelo grower and a farm restaurant, tasting fruit and dishes that use pomelo ingredients. The location introduces the hillside landscape behind Bali's waterfront.",
+          "descriptionZh": "",
+          "seconds": 2488,
+          "located": true,
+          "approximate": false,
+          "precision": "official New Taipei business GeoCoordinates",
+          "visitNotes": [
+            "The restaurant remains in New Taipei's tourism listing, which notes that business information is supplied by the operator. Fruit seasons, picking visits, menus and opening arrangements need direct confirmation."
+          ],
+          "sources": [
+            {
+              "url": "https://newtaipei.travel/zh-tw/shop/detail/208108",
+              "title": "newtaipei.travel"
+            },
+            {
+              "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/tourismservicesite_a15010000h_000627",
+              "title": "media.taiwan.net.tw"
+            },
+            {
+              "url": "https://www.northguan-nsa.gov.tw/common/down.ashx?Lang=1&SNo=10005159",
+              "title": "northguan-nsa.gov.tw"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        }
+      ],
+      "segments": [],
+      "vocabulary": [
+        {
+          "word": "藍色公路",
+          "meaning": "waterborne travel routes, here along the Tamsui River"
+        },
+        {
+          "word": "還願",
+          "meaning": "to return and give thanks after a wish or prayer"
+        },
+        {
+          "word": "河口",
+          "meaning": "river mouth; estuary"
+        },
+        {
+          "word": "左岸／右岸",
+          "meaning": "left/right bank, defined facing downstream"
+        },
+        {
+          "word": "紅樹林",
+          "meaning": "mangrove forest"
+        },
+        {
+          "word": "文旦柚",
+          "meaning": "a local pomelo variety"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "新北金山：小旅行，慢慢玩",
+      "titleEn": "Jinshan: a slower north-coast day",
+      "shortTitle": "A slower day in Jinshan",
+      "episode": "05",
+      "videoId": "nGnxhJ6O1PY",
+      "youtubeUrl": "https://www.youtube.com/watch?v=nGnxhJ6O1PY",
+      "lingqUrl": "https://www.lingq.com/en/learn/zh-t/web/lesson/47493620",
+      "published": "2012-09-10",
+      "summary": "Windy explores Jinshan through hot springs, a river-canoeing lesson, countryside food experiences, an ancestral house, local crafts and old-street sweets. The programme is historical: it is a guide to the lesson's geography and vocabulary, not a claim that every 2012 business or activity is still available.",
+      "summaryZh": "從泡湯、員潭溪獨木舟，到田園焢窯、芑豐居、木雕與老街點心，這一集把金山的山海、農村和日常生活串起來。節目上傳於2012年，店家與活動是否仍提供服務，出發前必須另外確認。",
+      "geography": "Jinshan is on New Taipei City's north coast, between the Datun foothills and the sea. The river activity is near the Jinshan–Wanli coastal area. These stops are not in central Taipei City.",
+      "regions": [
+        "65000"
+      ],
+      "image": "images/lesson-2.jpg",
+      "color": "#bd593b",
+      "places": [
+        {
+          "id": "jinshan-teahouse-unverified",
+          "order": 1,
+          "name": "溫泉茶館（店名待核對）",
+          "nameEn": "Hot-spring teahouse — identity unverified",
+          "lat": null,
+          "lng": null,
+          "region": "65000",
+          "address": null,
+          "district": "金山區",
+          "description": "The first main segment combines a bath, tea and a meal with local ingredients. The host introduces a local called 貝克祥, but the supplied spoken transcript does not establish the business name.",
+          "descriptionZh": "第一站結合泡湯、品茶與在地食材料理。字幕提到綽號「貝克祥」的在地人，但未能從口述字幕確定店名。",
+          "seconds": 84,
+          "located": false,
+          "approximate": false,
+          "precision": "Exact filming location not verified; intentionally no map pin.",
+          "visitNotes": [
+            "No map pin: do not treat a plausible search result as the confirmed filming location. Current operation is unverified."
+          ],
+          "sources": [
+            {
+              "url": "https://www.youtube.com/watch?v=nGnxhJ6O1PY&t=84s",
+              "title": "Official episode"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "jinshan-governor-hot-spring",
+          "order": 2,
+          "name": "舊金山總督溫泉",
+          "nameEn": "Old Jinshan Governor Hot Spring",
+          "lat": 25.221859,
+          "lng": 121.645896,
+          "region": "65000",
+          "address": "新北市金山區民生路196號",
+          "district": "金山區",
+          "description": "A coastal hot-spring venue associated with the Japanese-era governor's guesthouse. The episode describes its golden-coloured spring water and rooftop views. The later crab hotpot scene aligns with the venue's documented signature dish, 金多蟹跳跳鍋.",
+          "descriptionZh": "節目介紹日治時期總督會館相關的海濱溫泉建築、金黃色泉水與頂樓景觀。後段出現的「金多蟹跳跳鍋」也與官方店家資料記載的招牌料理相符。",
+          "seconds": 596,
+          "located": true,
+          "approximate": true,
+          "precision": "Official attraction/map anchor, not a surveyed entrance.",
+          "visitNotes": [
+            "The historic episode does not establish current prices, opening times or which bathing facilities are available. Check the operator before visiting."
+          ],
+          "sources": [
+            {
+              "url": "https://newtaipei.travel/zh-tw/shop/detail/207767",
+              "title": "New Taipei official tourism: 舊金山總督溫泉會館"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=nGnxhJ6O1PY&t=596s",
+              "title": "Official episode segment"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "jinshan-yuantan-river",
+          "order": 3,
+          "name": "員潭溪沿岸（方向示意點）",
+          "nameEn": "Yuantan River area — orientation only",
+          "lat": 25.2207,
+          "lng": 121.6476,
+          "region": "65000",
+          "address": "新北市金山／萬里交界，員潭溪近水尾漁港河段",
+          "district": "金山／萬里交界",
+          "description": "The host learns paddling on Yuantan River and explores its ecology. The point identifies the river corridor, not the exact 2012 launch site, a verified rental operator or an access instruction.",
+          "descriptionZh": "主持人在員潭溪學習獨木舟並認識溪流生態。此點只標示河段方向，不代表2012年的確切下水點，也不表示現在有可租借獨木舟的業者。",
+          "seconds": 689,
+          "located": true,
+          "approximate": true,
+          "precision": "Approximate area marker, not an entrance or activity launch site.",
+          "visitNotes": [
+            "Dated advisory: an official notice of 2025-03-10 prohibited entry onto the damaged Yuantan River Landscape Bridge; a later notice scheduled demolition for 2025-11-28 to 2026-01-11. These notices do not establish a reopening by December 2026. Do not use this pin as an invitation to enter the old bridge or as proof of current canoe access."
+          ],
+          "sources": [
+            {
+              "url": "https://www.northguan-nsa.gov.tw/user/article.aspx?Lang=1&SNo=04007531",
+              "title": "North Coast official tourism: river estuary and bridge area"
+            },
+            {
+              "url": "https://admin.taiwan.net.tw/fapi/AttFile?id=39536&type=NewsAttFile",
+              "title": "Official riverbank ecology report"
+            },
+            {
+              "url": "https://www.northguan-nsa.gov.tw/common/down.ashx?Lang=1&SNo=10005742",
+              "title": "Official 2025 bridge closure notice"
+            },
+            {
+              "url": "https://www.northguan-nsa.gov.tw/USER/article.aspx?Lang=1&SNo=04008887",
+              "title": "Official bridge-demolition notice"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=nGnxhJ6O1PY&t=689s",
+              "title": "Official episode canoe segment"
+            }
+          ],
+          "photo": {
+            "path": "images/jinshan-yuantan-river.jpg",
+            "alt": "新北市金山區員潭溪的河岸景觀，2025年照片",
+            "source": "https://commons.wikimedia.org/wiki/File:2025_Yuantan_River_A2.jpg",
+            "creator": "Taiwankengo",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "subStops": []
+        },
+        {
+          "id": "jinshan-countryside-stay-unverified",
+          "order": 4,
+          "name": "田園民宿、地瓜田與焢窯（名稱待核對）",
+          "nameEn": "Countryside stay, sweet-potato harvest and earth oven",
+          "lat": null,
+          "lng": null,
+          "region": "65000",
+          "address": null,
+          "district": "金山區",
+          "description": "The host visits a colourful countryside guesthouse, meets the farmer 順子, digs sweet potatoes and cooks them in an earth oven. The spoken transcript does not name the property, so the itinerary retains the experience without inventing a precise pin.",
+          "descriptionZh": "主持人住進彩色客房的田園民宿，跟「順子大哥」挖地瓜、學習焢窯。口述字幕未說明民宿名稱，因此保留這個重要段落，但不假設精確店址。",
+          "seconds": 1243,
+          "located": false,
+          "approximate": false,
+          "precision": "Exact filming location not verified; intentionally no map pin.",
+          "visitNotes": [
+            "No map pin until the filming property is confirmed. Do not substitute an unrelated current farm or infer that its 2012 activities can still be booked."
+          ],
+          "sources": [
+            {
+              "url": "https://www.youtube.com/watch?v=nGnxhJ6O1PY&t=1243s",
+              "title": "Official episode countryside segment"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "jinshan-qifeng-house",
+          "order": 5,
+          "name": "芑豐居（李芑豐古宅）",
+          "nameEn": "Qifeng House — Li family ancestral residence",
+          "lat": 25.23057,
+          "lng": 121.62647,
+          "region": "65000",
+          "address": "新北市金山區清水路21巷3號",
+          "district": "金山區",
+          "description": "A traditional ancestral house reached during the episode's cycling-and-history section. Its courtyard, roof decoration and pond turn the discussion from food and activities to local family history.",
+          "descriptionZh": "單車古蹟段落介紹李家祖厝芑豐居，透過院落、屋脊裝飾與半月池認識金山地方家族的歷史。",
+          "seconds": 1836,
+          "located": true,
+          "approximate": true,
+          "precision": "Official attraction/map anchor, not a surveyed entrance.",
+          "visitNotes": [
+            "A lived-in private residence, not an unrestricted museum. The official tourism page permits exterior viewing without disturbance and says the interior is not open to visitors. Respect residents and signs."
+          ],
+          "sources": [
+            {
+              "url": "https://newtaipei.travel/zh-tw/attractions/detail/109772",
+              "title": "New Taipei official tourism: 芑豐居"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=nGnxhJ6O1PY&t=1836s",
+              "title": "Official episode heritage segment"
+            }
+          ],
+          "photo": {
+            "path": "images/jinshan-qifeng-house.jpg",
+            "alt": "李芑豐古厝（芑豐居）的三合院與半月池",
+            "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E8%8A%91%E8%B1%90%E5%8F%A4%E5%8E%9D.jpg",
+            "creator": "Smchen43",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "subStops": []
+        },
+        {
+          "id": "jinshan-bass-pond-historical",
+          "order": 6,
+          "name": "山水黑鱸競技場（歷史店家資料）",
+          "nameEn": "Shanshui bass-fishing venue — historical listing",
+          "lat": null,
+          "lng": null,
+          "region": "65000",
+          "address": "歷史資料列：新北市金山區南勢湖20號（往陽金公路方向約800公尺）",
+          "district": "金山區",
+          "description": "The host meets 傑哥, tries collecting clams and learns to fish for bass. An official tourism-data listing identifies a Jinshan venue with matching bass-and-clam activities and a historical address; precise map coordinates and current operation have not been verified.",
+          "descriptionZh": "主持人向「傑哥」學習摸蜆與釣黑鱸。官方觀光資料曾列出符合這些活動的「山水黑鱸競技場」及歷史地址，但目前未核實座標與營運情況。",
+          "seconds": 2074,
+          "located": false,
+          "approximate": false,
+          "precision": "Exact filming location not verified; intentionally no map pin.",
+          "visitNotes": [
+            "No precise pin: an old official tourism listing is not proof that the business still operates. Its former New Taipei attraction URL no longer resolves. Do not reuse the old prices or phone number as current information."
+          ],
+          "sources": [
+            {
+              "url": "https://www.medicaltravel.org.tw/Scenery-Content.aspx?idstr=C1_382000000A_009798&l=1&name=&p=89&position=0&regcode=",
+              "title": "Taiwan International Medical Travel official tourism-data listing"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=nGnxhJ6O1PY&t=2074s",
+              "title": "Official episode bass-and-clam segment"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "jinshan-owl-workshop-unverified",
+          "order": 7,
+          "name": "陳老師的貓頭鷹木雕工作室（位置待核對）",
+          "nameEn": "Mr. Chen's owl-carving studio — location unverified",
+          "lat": null,
+          "lng": null,
+          "region": "65000",
+          "address": null,
+          "district": "金山區",
+          "description": "A sculptor introduced as 陳老師 prepares 福來雞 barrel-roasted chicken and demonstrates owl carving. The transcript establishes the activity, but not a unique business name, public visitor address or current opening arrangement.",
+          "descriptionZh": "節目拜訪「陳老師」，品嘗福來雞桶仔雞，並看他雕刻貓頭鷹。字幕能確認活動內容，卻不足以確認特定店名、公開參觀地址或目前的開放方式。",
+          "seconds": 2295,
+          "located": false,
+          "approximate": false,
+          "precision": "Exact filming location not verified; intentionally no map pin.",
+          "visitNotes": [
+            "No map pin. Do not confuse the dish name 福來雞 with unrelated modern fried-chicken businesses, or publish an unverified artist's private home address."
+          ],
+          "sources": [
+            {
+              "url": "https://www.youtube.com/watch?v=nGnxhJ6O1PY&t=2295s",
+              "title": "Official episode craft-and-chicken segment"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "jinshan-jinbaoli-old-street",
+          "order": 8,
+          "name": "金山老街（金包里老街）",
+          "nameEn": "Jinshan / Jinbaoli Old Street",
+          "lat": 25.22183,
+          "lng": 121.63827,
+          "region": "65000",
+          "address": "新北市金山區金包里街",
+          "district": "金山區",
+          "description": "The final segment strolls along Jinbaoli Old Street and samples traditional snacks, including 涼糕. Use the official street-centre marker for orientation; the transcript does not securely identify the individual cake shop.",
+          "descriptionZh": "最後走逛金包里老街，尋找傳統小吃與涼糕。地圖標示的是官方老街定位點，不代表某一家未能核對店名的涼糕店。",
+          "seconds": 2609,
+          "located": true,
+          "approximate": true,
+          "precision": "Official attraction/map anchor, not a surveyed entrance.",
+          "visitNotes": [
+            "Street-area marker, not an individual shop entrance. Food stalls and opening times may have changed since 2012."
+          ],
+          "sources": [
+            {
+              "url": "https://newtaipei.travel/zh-tw/attractions/detail/109769",
+              "title": "New Taipei official tourism: 金山老街"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=nGnxhJ6O1PY&t=2609s",
+              "title": "Official episode old-street segment"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        }
+      ],
+      "segments": [
+        {
+          "order": 1,
+          "placeId": "jinshan-teahouse-unverified",
+          "name": "泡湯、品茶與在地食材料理",
+          "timestampSeconds": 84
+        },
+        {
+          "order": 2,
+          "placeId": "jinshan-governor-hot-spring",
+          "name": "海濱總督溫泉與黃金泉",
+          "timestampSeconds": 596
+        },
+        {
+          "order": 3,
+          "placeId": "jinshan-yuantan-river",
+          "name": "員潭溪獨木舟與生態",
+          "timestampSeconds": 689
+        },
+        {
+          "order": 4,
+          "placeId": "jinshan-governor-hot-spring",
+          "name": "金多蟹跳跳火鍋",
+          "timestampSeconds": 1079,
+          "note": "The official venue page documents this signature dish. Treat as a meal segment, not proof of a separate additional venue or a literal same-day backtrack."
+        },
+        {
+          "order": 5,
+          "placeId": "jinshan-countryside-stay-unverified",
+          "name": "田園民宿",
+          "timestampSeconds": 1243
+        },
+        {
+          "order": 6,
+          "placeId": "jinshan-countryside-stay-unverified",
+          "name": "挖地瓜與焢窯",
+          "timestampSeconds": 1373
+        },
+        {
+          "order": 7,
+          "placeId": "jinshan-qifeng-house",
+          "name": "單車古蹟線與芑豐居",
+          "timestampSeconds": 1836
+        },
+        {
+          "order": 8,
+          "placeId": "jinshan-bass-pond-historical",
+          "name": "摸蜆與釣黑鱸",
+          "timestampSeconds": 2074
+        },
+        {
+          "order": 9,
+          "placeId": "jinshan-owl-workshop-unverified",
+          "name": "福來雞與貓頭鷹木雕",
+          "timestampSeconds": 2295
+        },
+        {
+          "order": 10,
+          "placeId": "jinshan-jinbaoli-old-street",
+          "name": "金包里老街與涼糕",
+          "timestampSeconds": 2609
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "溫泉",
+          "meaning": "hot spring"
+        },
+        {
+          "word": "硫磺",
+          "meaning": "sulfur"
+        },
+        {
+          "word": "獨木舟",
+          "meaning": "canoe or kayak"
+        },
+        {
+          "word": "焢窯",
+          "meaning": "cooking in a covered earth oven; a Taiwanese countryside activity"
+        },
+        {
+          "word": "古厝",
+          "meaning": "old traditional house"
+        },
+        {
+          "word": "摸蜆",
+          "meaning": "collect clams by feeling for them in shallow water"
+        },
+        {
+          "word": "木雕",
+          "meaning": "wood carving"
+        },
+        {
+          "word": "涼糕",
+          "meaning": "a chilled traditional cake or jelly-like sweet"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "基隆・顛覆雨都印象，客製深度遊",
+      "titleEn": "Keelung beyond the rain: fishing villages, sea caves and local crafts",
+      "shortTitle": "Beyond the rainy-city label",
+      "episode": "244",
+      "videoId": "navs9cMzb3w",
+      "youtubeUrl": "https://www.youtube.com/watch?v=navs9cMzb3w",
+      "lingqUrl": "https://www.lingq.com/en/learn/zh-t/web/lesson/47493621",
+      "published": "2017-02-13",
+      "summary": "A community-led introduction to Keelung: a fishing-village exchange space, Waimushan's coast and sandal-making traditions, a hilltop viewpoint, local seafood, a sea cave, seafood snacks, charcoal-grilled fish cakes and an old building reused as a fashion shop.",
+      "summaryZh": "從長潭漁村的旅人交流空間出發，認識八斗子的地方故事，再到外木山看海與認識草鞋工藝，走訪大武崙山、回漁村吃海鮮，接著探索佛手洞、品嘗海味點心，最後看正濱的吉古拉製作與義二路老屋裡的服飾店。",
+      "geography": "The episode moves between Badouzi/Changtan on Keelung's eastern side, Waimushan and Dawulun to the west, and the inner harbour. The sequence is programme order, not a recommended shortest driving route or proof that every stop was filmed in one day.",
+      "regions": [
+        "10017"
+      ],
+      "image": "images/lesson-3.jpg",
+      "color": "#365da0",
+      "places": [
+        {
+          "id": "changtanli-fishing-harbour",
+          "order": 1,
+          "name": "長潭里漁港",
+          "nameEn": "Changtanli Fishing Harbour",
+          "lat": 25.140525,
+          "lng": 121.801178,
+          "region": "10017",
+          "address": "基隆市中正區北寧路369巷・長潭里漁港",
+          "district": "",
+          "description": "The opening visit introduces the small fishing harbour and its community. Look for the fishing lights on the boats and the connection between work, daily life and local storytelling.",
+          "descriptionZh": "先從小漁港認識長潭漁村，留意漁船上的燈具，以及在地人如何介紹漁村生活。",
+          "seconds": 114,
+          "located": true,
+          "approximate": false,
+          "precision": "City-government harbour booklet gives N25°8′25.89″, E121°48′4.24″. Converted to decimal degrees; this marks the harbour, not a business entrance.",
+          "visitNotes": [
+            "This is a working fishing harbour. The pin is an orientation point, not permission to enter piers, boats or conservation areas."
+          ],
+          "sources": [
+            {
+              "url": "https://www.klcg.gov.tw/wSite/public/Attachment/009/f1638786827859.pdf#page=46",
+              "title": "基隆市政府漁港資料：長潭里漁港（含座標）"
+            },
+            {
+              "url": "https://ship.nmmst.gov.tw/ship/content/141/603",
+              "title": "國立海洋科技博物館：長潭里漁港與望海巷漁港"
+            },
+            {
+              "url": "https://www.klzz.klcg.gov.tw/tw/klzz/971-99495.html",
+              "title": "長潭里官方介紹"
+            }
+          ],
+          "photo": {
+            "path": "images/changtanli-fishing-harbour.jpg",
+            "alt": "Fishing boats and the setting of Changtanli Fishing Harbour in Keelung",
+            "source": "https://commons.wikimedia.org/wiki/File:%E9%95%B7%E6%BD%AD%E9%87%8C%E6%BC%81%E6%B8%AF_Changtanli_Fishing_Harbor_-_panoramio.jpg",
+            "creator": "lienyuan lee",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+          },
+          "subStops": []
+        },
+        {
+          "id": "witch-backpacker-exchange",
+          "order": 2,
+          "name": "女巫國際背包客生活概念館（節目中的交流空間）",
+          "nameEn": "Keelung Backpacker / Witch travellers' exchange space",
+          "lat": null,
+          "lng": null,
+          "region": "10017",
+          "address": "基隆市中正區北寧路369巷21號（商圈聯盟刊載地址）",
+          "district": "",
+          "description": "The hosts visit a former fishing-village museum reused as a backpackers' information and exchange space, with fishing objects and local stories. The programme presents one local account of the name Badouzi; treat it as a story told in the episode rather than a settled etymology.",
+          "descriptionZh": "年輕團隊把漁村生活體驗館轉為旅人交流空間，保存漁具、船模型與地方記憶；節目在此談八斗子地名與女巫傳說。",
+          "seconds": 233,
+          "located": false,
+          "approximate": false,
+          "precision": "Exact filming location not verified; intentionally no map pin.",
+          "visitNotes": [
+            "Address listed by the local business association; coordinates and present operation not independently confirmed. Do not invent a precise pin.",
+            "Historical episode venue. Confirm the operator and access before planning a visit; this entry is not a current accommodation listing."
+          ],
+          "sources": [
+            {
+              "url": "https://www.badouzi.com.tw/store-22.html",
+              "title": "八斗子商圈聯盟：女巫背包客"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "waimushan-coast",
+          "order": 3,
+          "name": "外木山海濱／情人湖濱海大道",
+          "nameEn": "Waimushan Coast / Lovers' Lake Coastal Boulevard",
+          "lat": 25.163322,
+          "lng": 121.7271,
+          "region": "10017",
+          "address": "基隆市中山區湖海路一段",
+          "district": "",
+          "description": "The coastal stop connects Keelung's rocky shoreline with a discussion of traditional straw-sandal making. The craft interview takes place with local elders; the map marks the public coastal boulevard, not their private home.",
+          "descriptionZh": "沿海岸看岩岸與海景，再透過草鞋編織的訪談，認識漁村生活中的手作技藝。",
+          "seconds": 519,
+          "located": true,
+          "approximate": true,
+          "precision": "Tourism Administration listing gives longitude 121.72710 / latitude 25.163322 for the coastal boulevard. It is an area-orientation pin, not the exact filming spot or a private craft studio.",
+          "visitNotes": [
+            "Use official access and weather information. The episode is not a safety assessment for swimming, rocky shore access or storm conditions."
+          ],
+          "sources": [
+            {
+              "url": "https://www.taiwan.net.tw/m1.aspx?id=9727&sNo=0001016",
+              "title": "交通部觀光署：外木山情人湖濱海大道（含座標與地址）"
+            },
+            {
+              "url": "https://camera.klcg.gov.tw/node/730",
+              "title": "基隆市政府協拍小組：外木山濱海大道"
+            }
+          ],
+          "photo": {
+            "path": "images/waimushan-coast.jpg",
+            "alt": "Keelung's Waimushan coastline",
+            "source": "https://commons.wikimedia.org/wiki/File:2026.03.27_Coast_of_Waimushan.jpg",
+            "creator": "中華民國總統府 / Office of the President (photograph: I Chen Lin)",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+          },
+          "subStops": []
+        },
+        {
+          "id": "dawulun-fort-and-mountain",
+          "order": 4,
+          "name": "大武崙砲台與大武崙山三角點",
+          "nameEn": "Dawulun Fort and Mount Dawulun viewpoint",
+          "lat": 25.158659,
+          "lng": 121.70934,
+          "region": "10017",
+          "address": "基隆市安樂區基金一路208巷19號（砲台／登山入口一帶）",
+          "district": "",
+          "description": "The programme moves from the fort entrance to a hilltop triangulation point overlooking the coast. These are adjacent parts of one mountain visit, not two distant attractions.",
+          "descriptionZh": "先到砲台入口，再沿山徑登上三角點眺望海岸。字幕把到達砲台與抵達山頂分成兩段；地圖以官方砲台景點座標作共同定位。",
+          "seconds": 1086,
+          "located": true,
+          "approximate": true,
+          "precision": "Tourism Administration gives 121.70934 / 25.158659 for 大武崙砲台. This pin anchors the fort/mountain visit; it does not claim to identify the summit stone or a shortcut entrance precisely.",
+          "visitNotes": [
+            "Do not use the episode's short walking-time estimate as a current guarantee. The footage discusses slippery conditions after rain; check present trail access and weather."
+          ],
+          "sources": [
+            {
+              "url": "https://www.taiwan.net.tw/m1.aspx?id=8520&print=1&sno=0001105",
+              "title": "交通部觀光署：大武崙砲台（含座標與地址）"
+            },
+            {
+              "url": "https://travel.klcg.gov.tw/TourContent.aspx?n=7831&s=514",
+              "title": "基隆觀光：大武崙砲台及山頂延伸路線"
+            },
+            {
+              "url": "https://isports.sa.gov.tw/apps/TIS/TIS05/TIS0550M_02V1.aspx?PKNO=3",
+              "title": "教育部體育署i運動：大武崙山步道資訊"
+            }
+          ],
+          "photo": {
+            "path": "images/dawulun-fort-and-mountain.jpg",
+            "alt": "The ruins at Dawulun Fort in Keelung",
+            "source": "https://commons.wikimedia.org/wiki/File:Dawulun_Fort_DSC_0854_(9598335561).jpg",
+            "creator": "Yu-Ching Chu",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          },
+          "subStops": [
+            {
+              "name": "大武崙砲台入口",
+              "timestampSeconds": 1086
+            },
+            {
+              "name": "大武崙山三等三角點",
+              "timestampSeconds": 1365
+            }
+          ]
+        },
+        {
+          "id": "changtan-fishing-mothers-meal",
+          "order": 5,
+          "name": "討海廊／漁娘料理（節目中的漁村午餐）",
+          "nameEn": "Changtan fishing mothers' seafood meal — historical restaurant stop",
+          "lat": null,
+          "lng": null,
+          "region": "10017",
+          "address": "長潭里漁村內；節目餐廳的精確現址未以一手資料核實",
+          "district": "",
+          "description": "Returning to Changtan, the hosts try local fishing-family cooking and discuss squid, mackerel fried rice and a seaweed-jelly drink. Keep this return leg in the broadcast sequence so the east–west geography remains clear.",
+          "descriptionZh": "節目回到長潭漁村，吃以在地漁貨做成的家常料理，並談小卷、透抽、鯖魚炒飯與石花凍。",
+          "seconds": 1489,
+          "located": false,
+          "approximate": false,
+          "precision": "Exact filming location not verified; intentionally no map pin.",
+          "visitNotes": [
+            "Historical business. The episode's source metadata names 討海廊, but the spoken captions do not establish the street address. Exact address, coordinates and current operation remain unverified; no pin is supplied.",
+            "Do not present the 2017 programme's menu, prices or business as current. The museum source corroborates the community-cooking context, not this exact restaurant address."
+          ],
+          "sources": [
+            {
+              "url": "https://www.youtube.com/watch?v=navs9cMzb3w&t=1489s",
+              "title": "節目來源：GoGoTaiwan Ep244（討海廊標籤；午餐段）"
+            },
+            {
+              "url": "https://www.nmmst.gov.tw/chhtml/publication_detail/519/10/39",
+              "title": "國立海洋科技博物館：長潭漁村社區廚房與漁村轉型背景"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "buddhas-hand-cave",
+          "order": 6,
+          "name": "佛手洞",
+          "nameEn": "Buddha's Hand Cave",
+          "lat": 25.145208,
+          "lng": 121.747944,
+          "region": "10017",
+          "address": "基隆市中山區仁安街11號",
+          "district": "",
+          "description": "The hosts explore the narrow passages of a natural sea cave on the west side of Keelung Harbour and look for the hand-like rock formation that gives it its name.",
+          "descriptionZh": "在基隆港西側的天然海蝕洞中穿過狹窄通道，尋找石壁上像手掌的天然紋理。",
+          "seconds": 1711,
+          "located": true,
+          "approximate": true,
+          "precision": "Wikimedia Commons location is 25°08′42.75″N, 121°44′52.6″E; converted to decimal degrees. Official Keelung pages corroborate the name and 仁安街11號 address. Treat as attraction-level orientation, not an exact entrance survey.",
+          "visitNotes": [
+            "The city tourism page warns that rain can make cave paths wet and slippery. Check current access and use appropriate footwear."
+          ],
+          "sources": [
+            {
+              "url": "https://camera.klcg.gov.tw/node/679",
+              "title": "基隆市政府協拍小組：佛手洞（地址）"
+            },
+            {
+              "url": "https://travel.klcg.gov.tw/TourContent.aspx?n=8845&s=545&sms=12546",
+              "title": "基隆觀光：佛手洞與濕滑注意事項"
+            },
+            {
+              "url": "https://www.kljs.klcg.gov.tw/tw/kljs/750-98475.html",
+              "title": "基隆市中山區公所：佛手洞"
+            },
+            {
+              "url": "https://commons.wikimedia.org/wiki/Category:Buddha%27s_Hand_Cave",
+              "title": "Wikimedia Commons：佛手洞位置"
+            }
+          ],
+          "photo": {
+            "path": "images/buddhas-hand-cave.jpg",
+            "alt": "Buddha's Hand Cave in Keelung",
+            "source": "https://commons.wikimedia.org/wiki/File:Buddha%27s_Hand_Cave_01_20250806.jpg",
+            "creator": "阿道",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          "subStops": []
+        },
+        {
+          "id": "shizhiyi-fossil-crisps",
+          "order": 7,
+          "name": "食之飴・化石燒",
+          "nameEn": "Shizhiyi seafood fossil crisps",
+          "lat": null,
+          "lng": null,
+          "region": "10017",
+          "address": "基隆市中正區八斗街37號（目前觀光署店家資料；節目拍攝店址未確認）",
+          "district": "",
+          "description": "A local producer presses seafood into crisp, fossil-like snacks, connecting the fishing catch with a distinctive gift to take home.",
+          "descriptionZh": "用壓烤方式把在地海鮮做成像化石的薄脆點心，是節目用來連結漁港生活與伴手禮創意的一站。",
+          "seconds": 2097,
+          "located": false,
+          "approximate": false,
+          "precision": "Exact filming location not verified; intentionally no map pin.",
+          "visitNotes": [
+            "The official tourism listing gives 八斗街37號, but coordinates and whether this matches the premises filmed in 2017 have not been verified. No guessed pin is supplied.",
+            "Verify the current shop and hours before travelling. Different official materials have carried different hours, so none are reproduced here."
+          ],
+          "sources": [
+            {
+              "url": "https://media.taiwan.net.tw/en-us/portal/travel/details/restaurant_376570000a_000647",
+              "title": "交通部觀光署觀光多媒體開放資料：食之飴（資料編修來源基隆市文化觀光局）"
+            },
+            {
+              "url": "https://www.taiwan.net.tw/att/travelcenter/5432.pdf",
+              "title": "交通部觀光署：食之飴借問站中英折頁"
+            },
+            {
+              "url": "https://www.badouzi.com.tw/store-16.html",
+              "title": "八斗子商圈聯盟：食之飴商行"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "zhengbin-charcoal-chikuwa",
+          "order": 8,
+          "name": "正濱手工炭烤吉古拉",
+          "nameEn": "Handmade charcoal-grilled chikuwa at Zhengbin",
+          "lat": null,
+          "lng": null,
+          "region": "10017",
+          "address": "基隆市中正區正濱路與中正路一帶（觀光署折頁所示區域；精確店面門牌未以一手資料確認）",
+          "district": "",
+          "description": "At a small workshop near Zhengbin Harbour, fish paste is shaped around rods and turned over charcoal. The segment explains why Keelung locals call this fish-cake snack jīgǔlā rather than simply zhúlún.",
+          "descriptionZh": "在正濱漁港旁看魚漿裹上鐵棒、在炭火上轉烤，認識基隆在地稱為「吉古拉」的竹輪。",
+          "seconds": 2216,
+          "located": false,
+          "approximate": false,
+          "precision": "Exact filming location not verified; intentionally no map pin.",
+          "visitNotes": [
+            "The shop is identifiable as the handmade charcoal-chikuwa stop, but its exact premises were not independently established from a primary-source map. A separate later stop is 松元魚板屋; do not merge them.",
+            "The programme's early-morning sales comments are historical, not verified current opening hours. The cultural-memory source explains the food, not a current business guarantee."
+          ],
+          "sources": [
+            {
+              "url": "https://www.taiwan.net.tw/att/travelcenter/1722.pdf",
+              "title": "交通部觀光署：基隆市原住民文化會館中英折頁（周邊地圖列手工炭烤吉古拉）"
+            },
+            {
+              "url": "https://tcmb.culture.tw/zh-tw/detail?id=168804&indexCode=Culture_Object",
+              "title": "文化部國家文化記憶庫：碳烤吉古拉"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=navs9cMzb3w&t=2216s",
+              "title": "節目：正濱吉古拉段落"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        },
+        {
+          "id": "matsumoto-fashion-old-house",
+          "order": 9,
+          "name": "松元魚板屋・風格旅行服飾店（歷史老屋再利用）",
+          "nameEn": "Matsumoto Fish Cake House — historic building reused as a fashion shop",
+          "lat": null,
+          "lng": null,
+          "region": "10017",
+          "address": "基隆市中正區義二路一帶；拍攝店址與目前營運未以一手資料核實",
+          "district": "",
+          "description": "Despite the fish-cake name, this is the episode's fashion-shop visit in a reused historic building. The hosts discuss the retained old-house details and clothing selected through travel—not a second food workshop.",
+          "descriptionZh": "名稱保留了老魚板店的歷史，但節目走進的其實是服飾店：老屋、窗花、旅行帶回的衣服與穿搭服務共同構成這一站。",
+          "seconds": 2460,
+          "located": false,
+          "approximate": false,
+          "precision": "Exact filming location not verified; intentionally no map pin.",
+          "visitNotes": [
+            "Historical business and old-building reuse. An independent community walking-route organiser identifies the 松元魚板屋 old site on 義二路; the exact storefront and current operator remain unverified, so no address number or precise pin is invented.",
+            "Do not label this stop as the charcoal-chikuwa workshop. Current operation is unknown; retain it as a clearly marked historical episode reference."
+          ],
+          "sources": [
+            {
+              "url": "https://www.youtube.com/watch?v=navs9cMzb3w&t=2460s",
+              "title": "節目：松元／風格旅行服飾店段落"
+            },
+            {
+              "url": "https://www.visionzero.tw/blog/2024-2025-national-zero-deaths-vision-walk-festival-results-keelung",
+              "title": "零死亡願景散步節主辦方：基隆路線提及義二路松元魚板屋舊址"
+            }
+          ],
+          "photo": null,
+          "subStops": []
+        }
+      ],
+      "segments": [],
+      "vocabulary": [
+        {
+          "word": "漁村",
+          "pinyin": "yú cūn",
+          "meaning": "fishing village"
+        },
+        {
+          "word": "背包客",
+          "pinyin": "bèi bāo kè",
+          "meaning": "backpacker"
+        },
+        {
+          "word": "草鞋",
+          "pinyin": "cǎo xié",
+          "meaning": "straw sandals"
+        },
+        {
+          "word": "三角點",
+          "pinyin": "sān jiǎo diǎn",
+          "meaning": "triangulation point; survey marker"
+        },
+        {
+          "word": "海蝕洞",
+          "pinyin": "hǎi shí dòng",
+          "meaning": "sea cave formed by erosion"
+        },
+        {
+          "word": "魚漿",
+          "pinyin": "yú jiāng",
+          "meaning": "fish paste"
+        },
+        {
+          "word": "吉古拉",
+          "pinyin": "jí gǔ lā",
+          "meaning": "Keelung local name for a chikuwa-style fish cake"
+        },
+        {
+          "word": "老屋",
+          "pinyin": "lǎo wū",
+          "meaning": "an old house or historic building"
+        }
+      ]
+    }
+  ],
+  "method": "Episode sequence and approximate timestamps from the saved lesson transcripts; names, addresses and location anchors checked against linked sources. Not frame-by-frame video verification.",
+  "routeNote": "Stop numbers follow the programme, not a recommended walking or driving route. Map points are orientation anchors, not surveyed entrances.",
+  "imageNote": "Location photos are credited individually. Where no licensed location photo is available, the thumbnail is explicitly labelled as the source episode preview."
+}
