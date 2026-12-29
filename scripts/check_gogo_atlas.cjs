@@ -1,4 +1,4 @@
-// Static, deterministic checks; the browser review covers map interactions.
+// Static, deterministic checks; DOM integration and visual browser QA are separate.
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -50,6 +50,9 @@ assert.equal(data.lessons[0].places.find(p => p.id === 'chocolate-wonderland-his
 assert.notEqual(data.lessons[2].places.find(p => p.id === 'matsumoto-fashion-old-house').id,
                 data.lessons[2].places.find(p => p.id === 'zhengbin-charcoal-chikuwa').id);
 const js = fs.readFileSync(path.join(assets, 'atlas.js'), 'utf8');
+const css = fs.readFileSync(path.join(assets, 'atlas.css'), 'utf8');
+assert(!/\.gogo-atlas\s+svg\s*\{/.test(css), 'Icon sizing must not shrink the Leaflet SVG map renderer');
+assert(js.includes('class="ga-icon"'), 'Decorative SVG icons have their own sizing class');
 assert(!/<iframe|<audio|<video|autoplay\s*[:=]/i.test(js), 'No unsolicited embedded/autoplay media');
 assert(!/api[_-]?key|Authorization:\s*['"]/.test(js), 'No runtime keys');
 assert(js.includes("'hashchange'"), 'Shareable lesson/region links must handle browser navigation');
