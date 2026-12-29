@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta name="description" content="Explore the places in the first three GoGo Taiwan lessons, from Taipei's riverfront to Jinshan and Keelung.">
+  <link rel="canonical" href="https://mdm508.github.io/post/gogo-taiwan-map/">
+  <title>GoGo Taiwan travel notebook · Coding With Matt</title>
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css">
+  <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.Default.css">
+  <link rel="stylesheet" href="atlas.css?v=1">
+  <style>
+    body{margin:0;background:#e9e1d3;color:#123e49;font:16px/1.6 ui-sans-serif,system-ui,sans-serif}
+    main{max-width:1240px;margin:0 auto;padding:0 1rem 1.5rem}
+    .standalone-nav{max-width:1200px;margin:0 auto;padding:1rem 0;display:flex;justify-content:space-between;gap:1rem;font-size:.95rem}
+    .standalone-nav a{color:#684421;text-decoration:none;font-weight:650}
+    .standalone-nav a:hover{text-decoration:underline}
+    main>.gogo-atlas{margin-top:0}
+    @media(min-width:1100px){main>.gogo-atlas{width:100%;left:auto;transform:none}}
+    @media(max-width:650px){main{padding:0 .75rem 1rem}.standalone-nav{padding:.8rem .3rem;font-size:.875rem}main>.gogo-atlas{margin:0}}
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="standalone-nav" aria-label="Website"><a href="/">Coding With Matt</a><a href="/post/gogo-taiwan-map/">About this notebook & text-only guides</a></nav>
+    <section class="gogo-atlas" id="gogo-atlas" data-gogo-atlas data-assets="/gogo-taiwan/" aria-label="GoGo Taiwan interactive travel notebook">
+      <div class="ga-loading" role="status">Unfolding the Taiwan map…</div>
+      <noscript><p>The map needs JavaScript. <a href="/post/gogo-taiwan-map/">The post includes text-only lesson guides.</a></p></noscript>
+    </section>
+  </main>
+  <script defer src="vendor/leaflet/leaflet.js"></script>
+  <script defer src="vendor/markercluster/leaflet.markercluster.js"></script>
+  <script defer src="atlas.js?v=1"></script>
+</body>
+</html>

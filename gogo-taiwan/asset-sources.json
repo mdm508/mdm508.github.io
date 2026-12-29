@@ -1,0 +1,54 @@
+{
+  "boundaries": {
+    "source": "https://raw.githubusercontent.com/plotdb/pdmaptw/master/dist/county.map.js",
+    "source_sha256": "fad37e8dc9c6d2ca23933f7aa72da7fc041af1e60a959aeaae1869ee1a095e97",
+    "government_release": {
+      "level": "county",
+      "file": "COUNTY_MOI_1140318",
+      "date": "2025-03-18"
+    },
+    "manifest": "https://raw.githubusercontent.com/plotdb/pdmaptw/master/manifest.json",
+    "license": {
+      "data": "政府資料開放授權條款第 1 版",
+      "data_url": "https://data.gov.tw/license",
+      "attribution": "內政部 / 內政部國土測繪中心",
+      "code": "MIT"
+    }
+  },
+  "leaflet": {
+    "version": "1.9.4",
+    "license": "BSD-2-Clause",
+    "source": "https://leafletjs.com/"
+  },
+  "markercluster": {
+    "version": "1.5.3",
+    "license": "MIT",
+    "source": "https://github.com/Leaflet/Leaflet.markercluster"
+  },
+  "episode_thumbnails": [
+    {
+      "lesson": 1,
+      "file": "images/lesson-1.jpg",
+      "source": "https://www.youtube.com/watch?v=LpWhxGrLl3M",
+      "original": "https://i.ytimg.com/vi/LpWhxGrLl3M/hqdefault.jpg",
+      "credit": "民視綜藝娛樂 Formosa TV Entertainments",
+      "usage": "Source episode preview thumbnail; not a photograph of every waypoint"
+    },
+    {
+      "lesson": 2,
+      "file": "images/lesson-2.jpg",
+      "source": "https://www.youtube.com/watch?v=nGnxhJ6O1PY",
+      "original": "https://i.ytimg.com/vi/nGnxhJ6O1PY/hqdefault.jpg",
+      "credit": "民視綜藝娛樂 Formosa TV Entertainments",
+      "usage": "Source episode preview thumbnail; not a photograph of every waypoint"
+    },
+    {
+      "lesson": 3,
+      "file": "images/lesson-3.jpg",
+      "source": "https://www.youtube.com/watch?v=navs9cMzb3w",
+      "original": "https://i.ytimg.com/vi/navs9cMzb3w/hqdefault.jpg",
+      "credit": "民視綜藝娛樂 Formosa TV Entertainments",
+      "usage": "Source episode preview thumbnail; not a photograph of every waypoint"
+    }
+  ]
+}
