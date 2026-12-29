@@ -20,7 +20,7 @@
     check: '<path d="m5 12 4 4L19 6"/>',
     info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/>',
   }[name] || '');
-  const icon = name => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">${shape(name)}</svg>`;
+  const icon = name => `<svg class="ga-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">${shape(name)}</svg>`;
   let data, geometry, overviewMap, lessonMap, currentLesson, activePoint, lastRegion = 'all';
   let overviewSignature = '', lessonSignature = '', initial = true, viewKey = '';
   const find = selector => root.querySelector(selector);
